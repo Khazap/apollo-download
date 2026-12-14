@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "style": "scan",
+  "colour": true,
+  "scan": { "turn": 0, "tiltX": 0, "tiltZ": 0, "scale": 1, "x": 0.08, "y": 0.06, "z": -0.02, "cut": 2.3 },
+  "seat": [0.33, 1.15, -0.7],
+  "zones": {
+    "desk": [0.35, 0.86, -1.3],
+    "phone": [0.62, 0.88, -1.12],
+    "shelf": [1.1, 0.88, 0.2],
+    "tv": [0.95, 0.95, -1.62],
+    "window": [0.45, 1.6, -1.72],
+    "bed": [-0.75, 0.8, -0.6],
+    "door": [1.0, 1.0, 1.82]
+  },
+  "labels": { "tv": "Computer" },
+  "fixes": {
+    "fix-tv": {
+      "title": "Switch the computer monitor off while you study",
+      "detail": "A lit screen at the edge of your vision pulls your eyes. Turn it back on in your break."
+    },
+    "fix-phone": {
+      "title": "Put your phone face-down on the bed, out of reach",
+      "detail": "Away from the desk for one sprint. You can check it in the break."
+    },
+    "fix-noise": {
+      "title": "Save the hardest questions for when it is quiet",
+      "detail": "Do easy recall work while there is sound around you, and the long questions later."
+    }
+  }
+}
